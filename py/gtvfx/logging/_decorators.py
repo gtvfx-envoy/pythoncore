@@ -3,7 +3,7 @@ import functools
 import inspect
 import os
 
-from gt.pycore import makeRelativePath
+from gtvfx.pycore import makeRelativePath
 
 
 __all__ = [

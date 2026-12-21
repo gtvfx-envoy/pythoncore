@@ -1,5 +1,5 @@
-"""Entry point for gt.pycore"""
-from gt.lazyimports import LazyImporter
+"""Entrypoint for gtvfx.logging"""
+from gtvfx.lazyimports import LazyImporter
 
 
 _LAZY_IMPORTS = LazyImporter()

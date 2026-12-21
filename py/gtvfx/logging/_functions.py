@@ -27,7 +27,7 @@ def setLevel(level: Union[str, int], name: Optional[str] = None) -> None:
         level: Log level as string ('debug', 'info', 'warning'/'warn') or 
             integer constant (logging.DEBUG, logging.INFO, logging.WARNING).
         name: Optional logger name. If None, sets the root logger level.
-            Examples: 'envoy', 'gt.pythoncore', __name__
+            Examples: 'envoy', 'gtvfx.pythoncore', __name__
     
     Returns:
         None
@@ -38,7 +38,7 @@ def setLevel(level: Union[str, int], name: Optional[str] = None) -> None:
         >>> setLevel('debug')
         
         >>> # Set specific logger to INFO
-        >>> setLevel('info', name='gt.pythoncore')
+        >>> setLevel('info', name='gtvfx.pythoncore')
         
         >>> # Use integer constant
         >>> setLevel(logging.WARNING)
@@ -49,7 +49,7 @@ def setLevel(level: Union[str, int], name: Optional[str] = None) -> None:
         >>> # For debugging workflow:
         >>> # 1. Start fresh Python session
         >>> # 2. Import and set level once
-        >>> from gt.logging import setLevel
+        >>> from gtvfx.logging import setLevel
         >>> setLevel('debug')  # See all debug messages
         >>> # 3. Do your debugging work
         >>> # 4. To reduce verbosity, restart session and set to 'info'

@@ -7,8 +7,8 @@ from pathlib import Path
 from threading import Lock, Thread
 from typing import Optional
 
-from gt.repl import ReplProgress
-from gt.gitutils import findRepoByBranchName, getLocalRepos, getCurrentBranchName
+from gtvfx.repl import ReplProgress
+from gtvfx.gitutils import findRepoByBranchName, getLocalRepos, getCurrentBranchName
 
 
 class BranchStatusReporter:

@@ -4,6 +4,6 @@
         "environment": [
             "python_env.json"
         ],
-        "alias": ["python", "-m", "gt.gitutils.tools.branch_status"]
+        "alias": ["python", "-m", "gtvfx.gitutils.tools.branch_status"]
     }
 }

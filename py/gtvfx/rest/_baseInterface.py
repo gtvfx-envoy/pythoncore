@@ -7,7 +7,7 @@ from urllib.parse import urljoin
 from typing import Any, Callable, Dict, Mapping, Optional, Union
 from requests.auth import AuthBase
 
-from gt.metaclasses import ABCSingleton
+from gtvfx.metaclasses import ABCSingleton
 
 from ._captureException import CaptureException
 
@@ -30,7 +30,7 @@ class BaseInterface(metaclass=ABCSingleton):
     
     ## Example:
     ```python
-    from gt.rest import BaseInterface
+    from gtvfx.rest import BaseInterface
     
     class WoWCreator(BaseInterface):
         def __init__(self, port: int = 6014) -> None:
