@@ -25,7 +25,7 @@ class ABCSingleton(ABCMeta):
     - Basic abstract singleton usage::
         ```python
         from abc import abstractmethod
-        from gtvfx.abstractclasses import ABCSingleton
+        from gtvfx.metaclasses import ABCSingleton
         
         class DatabaseInterface(metaclass=ABCSingleton):
             @abstractmethod
