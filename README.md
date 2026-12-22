@@ -86,7 +86,7 @@ gt/
 
 ## Modules
 
-### `gtvfx.config`
+### `gtvfx.configparser`
 
 INI-style config file helpers with automatic encoding detection.
 
