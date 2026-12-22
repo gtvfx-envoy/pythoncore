@@ -1,5 +1,5 @@
-"""Entry point for repl package namespace"""
-from gt.lazyimports import LazyImporter
+"""Namespace for win32 helper functions"""
+from gtvfx.lazyimports import LazyImporter
 
 
 _LAZY_IMPORTS = LazyImporter()

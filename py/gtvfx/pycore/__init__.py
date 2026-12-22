@@ -1,5 +1,5 @@
-"""Entry point for rest package namespace"""
-from gt.lazyimports import LazyImporter
+"""Entry point for gtvfx.pycore"""
+from gtvfx.lazyimports import LazyImporter
 
 
 _LAZY_IMPORTS = LazyImporter()

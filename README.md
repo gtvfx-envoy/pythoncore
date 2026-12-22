@@ -9,9 +9,9 @@ in `requirements.txt`.
 ## Requirements
 
 - **Python 3.10+**
-- **Windows** — several modules (`gt.win32`, `gt.winreg`, `gt.winmessages`,
+- **Windows** — several modules (`gtvfx.win32`, `gtvfx.winreg`, `gtvfx.winmessages`,
   UNC path helpers) depend on Win32 APIs and will not run on other platforms.
-  Pure-utility modules (`gt.pycore`, `gt.config`, `gt.xmlutils`, etc.) are
+  Pure-utility modules (`gtvfx.pycore`, `gtvfx.config`, `gtvfx.xmlutils`, etc.) are
   platform-agnostic.
 
 ---
@@ -86,7 +86,7 @@ gt/
 
 ## Modules
 
-### `gt.config`
+### `gtvfx.configparser`
 
 INI-style config file helpers with automatic encoding detection.
 
@@ -97,7 +97,7 @@ INI-style config file helpers with automatic encoding detection.
 
 ---
 
-### `gt.gitutils`
+### `gtvfx.gitutils`
 
 High-level wrappers around [GitPython](https://gitpython.readthedocs.io/).
 
@@ -114,12 +114,12 @@ High-level wrappers around [GitPython](https://gitpython.readthedocs.io/).
 | `pull` | Pull from remote |
 | `checkout` | Checkout a branch |
 
-**CLI tool** — `gt.gitutils.tools.branch_status` provides a Click-based command
+**CLI tool** — `gtvfx.gitutils.tools.branch_status` provides a Click-based command
 for reporting branch status across multiple local repos.
 
 ---
 
-### `gt.logging`
+### `gtvfx.logging`
 
 | Symbol | Description |
 |---|---|
@@ -128,7 +128,7 @@ for reporting branch status across multiple local repos.
 
 ---
 
-### `gt.metaclasses`
+### `gtvfx.metaclasses`
 
 | Symbol | Description |
 |---|---|
@@ -142,9 +142,9 @@ class MyService(metaclass=Singleton):
 
 ---
 
-### `gt.pycore`
+### `gtvfx.pycore`
 
-The largest module. All symbols are re-exported from the `gt.pycore` namespace.
+The largest module. All symbols are re-exported from the `gtvfx.pycore` namespace.
 
 #### Constants
 
@@ -200,7 +200,7 @@ Requires 7-Zip to be on `PATH` or installed at the default location.
 | `retry` | Iterable that drives a retry loop via a `for` / `with` pattern |
 
 ```python
-from gt.pycore import retry
+from gtvfx.pycore import retry
 
 for attempt in retry(retries=3, retry_delay=2, exceptions=ConnectionError):
     with attempt:
@@ -208,7 +208,7 @@ for attempt in retry(retries=3, retry_delay=2, exceptions=ConnectionError):
 ```
 
 ```python
-from gt.pycore import mappedDrive
+from gtvfx.pycore import mappedDrive
 
 with mappedDrive(r"\\server\share") as drive:
     print(drive)  # e.g. "Z:"
@@ -264,7 +264,7 @@ with mappedDrive(r"\\server\share") as drive:
 
 ---
 
-### `gt.repl`
+### `gtvfx.repl`
 
 Utilities for interactive terminal / REPL sessions.
 
@@ -277,7 +277,7 @@ Utilities for interactive terminal / REPL sessions.
 
 ---
 
-### `gt.rest`
+### `gtvfx.rest`
 
 Base classes for building REST API clients.
 
@@ -288,7 +288,7 @@ Base classes for building REST API clients.
 | `CaptureException` | Context manager / decorator that catches and logs `requests` exceptions |
 
 ```python
-from gt.rest import BaseInterface
+from gtvfx.rest import BaseInterface
 
 class MyApi(BaseInterface):
     @property
@@ -301,7 +301,7 @@ class MyApi(BaseInterface):
 
 ---
 
-### `gt.win32`
+### `gtvfx.win32`
 
 | Symbol | Description |
 |---|---|
@@ -310,7 +310,7 @@ class MyApi(BaseInterface):
 
 ---
 
-### `gt.winmessages`
+### `gtvfx.winmessages`
 
 | Symbol | Description |
 |---|---|
@@ -318,7 +318,7 @@ class MyApi(BaseInterface):
 
 ---
 
-### `gt.winreg`
+### `gtvfx.winreg`
 
 Full read/write access to the Windows Registry.
 
@@ -338,7 +338,7 @@ Full read/write access to the Windows Registry.
 
 ---
 
-### `gt.xmlutils`
+### `gtvfx.xmlutils`
 
 Thin helpers around `xml.etree.cElementTree`.
 
@@ -360,7 +360,7 @@ Thin helpers around `xml.etree.cElementTree`.
 
 | Variable | Module | Description |
 |---|---|---|
-| `NET_STORAGE_MAP` | `gt.pycore` | JSON object mapping UNC prefixes to drive letters |
+| `NET_STORAGE_MAP` | `gtvfx.pycore` | JSON object mapping UNC prefixes to drive letters |
 
 ---
 

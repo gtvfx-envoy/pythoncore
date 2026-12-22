@@ -1,4 +1,4 @@
-# Requirements for gt.pythoncore
+# Requirements for gtvfx.pythoncore
 # Maintain this file alongside the codebase as dependencies are added or removed.
 
 # HTTP / REST
@@ -7,21 +7,21 @@ requests
 # Progress bars (used in copytreeWithProgress)
 tqdm
 
-# Terminal colors (used in gt.repl)
+# Terminal colors (used in gtvfx.repl)
 colorama
 
-# Git introspection (used in gt.gitutils)
+# Git introspection (used in gtvfx.gitutils)
 gitpython
 
-# CLI argument parsing (used in gt.gitutils.tools.branch_status)
+# CLI argument parsing (used in gtvfx.gitutils.tools.branch_status)
 click
 
-# Platform-appropriate directories (used in gt.pycore._constants)
+# Platform-appropriate directories (used in gtvfx.pycore._constants)
 platformdirs
 
-# Character encoding detection (used in gt.config._configparser)
+# Character encoding detection (used in gtvfx.config._configparser)
 chardet
 
-# Windows API bindings (used in gt.win32, gt.pycore._path_functions, gt.pycore._user_functions)
+# Windows API bindings (used in gtvfx.win32, gtvfx.pycore._path_functions, gtvfx.pycore._user_functions)
 # Provides: win32api, win32com, win32net, pywintypes
 pywin32

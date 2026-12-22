@@ -1,5 +1,5 @@
 """Namespace for metaclasses"""
-from gt.lazyimports import LazyImporter
+from gtvfx.lazyimports import LazyImporter
 
 
 _LAZY_IMPORTS = LazyImporter()

@@ -30,7 +30,7 @@ def userConfigPathLocal(appName: str, *subDirs: str) -> Path:
     will create subdirectories under the config location.
         
     Examples:
-        >>> from gt.pycore import userConfigPathLocal
+        >>> from gtvfx.pycore import userConfigPathLocal
         >>> userConfigPathLocal('Foo', 'Bar')
         Path("%LOCALAPPDATA%/envoy/gt/config/Foo/Bar")
     
@@ -64,7 +64,7 @@ def userDataPathLocal(appName: str, *subDirs: str) -> Path:
     location.
     
     Examples:
-        >>> from gt.pycore import userDataPathLocal
+        >>> from gtvfx.pycore import userDataPathLocal
         >>> userDataPathLocal('wowcreator', 'scripts', 'awesome')
         Path("%LOCALAPPDATA%/envoy/gt/data/wowcreator/scripts/awesome")
         
@@ -97,7 +97,7 @@ def userLogPathLocal(appName: str, *subDirs: str) -> Path:
     location.
    
     Examples:
-        >>> from gt.pycore import userLogPathLocal
+        >>> from gtvfx.pycore import userLogPathLocal
         >>> userLogPathLocal('wowcreator', 'restapi')
         Path("%LOCALAPPDATA%/envoy/gt/log/wowcreator/restapi")
     

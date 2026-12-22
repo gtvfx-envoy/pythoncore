@@ -32,7 +32,7 @@ class Startup:
     - Basic usage inside a startup module::
         ```python
         import unreal
-        from gt.pycore import Startup
+        from gtvfx.pycore import Startup
 
         _startup = Startup(on_error=lambda name, exc: unreal.log_error(
             f"Startup step '{name}' failed: {exc}"
@@ -40,12 +40,12 @@ class Startup:
 
         @_startup
         def _init_menus():
-            from gt.unreal.menulib import MenuSession
+            from gtvfx.unreal.menulib import MenuSession
             MenuSession("STUDIO_MENU_ROOTS").load()
 
         @_startup
         def _init_context_menus():
-            from gt.unreal.menulib import ContextMenuSession
+            from gtvfx.unreal.menulib import ContextMenuSession
             ContextMenuSession("CONTEXT_MENU_ROOTS").load()
 
         _startup.run(globals())

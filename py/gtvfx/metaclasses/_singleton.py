@@ -20,7 +20,7 @@ class Singleton(type):
     Examples:
     - Basic singleton usage:
         ```python
-        from gt.metaclasses import Singleton
+        from gtvfx.metaclasses import Singleton
         
         class DatabaseConnection(metaclass=Singleton):
             def __init__(self):
